@@ -1,6 +1,6 @@
-There are two ways to get the source of Hashtopolis:  
+Get the source of Hashtopolis:  
 
-* Clone the full repository to the location on the web server where it should run, protect the directories which are outside of src and keep the git repository intact.  
+* [Clone](https://github.com/hashcatfhstp/hashtopolis_fork.git)the full repository to the location on the web server where it should run, protect the directories which are outside of src and keep the git repository intact.  
 
 NOTE: No future updates of this fork should be expected.  
 
