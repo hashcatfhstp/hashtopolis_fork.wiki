@@ -15,9 +15,10 @@ Access Management: This manages the access to functions and actions. It is used 
 
 
 ## Setup
+### Server
 - TODO
 
-## Client 
+### Client 
 - TODO
 
 ## Manual
