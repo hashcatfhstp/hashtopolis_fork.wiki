@@ -31,8 +31,8 @@ Install required software:
     sudo apt install git
     sudo apt install phpmyadmin
    
-secure the mysql installation:   
-    mysql_secure_installation
+secure the mysql installation (set strong PW, remove Users & test dbs etc.):   
+    `mysql_secure_installation`
 
 Create a mySQL User and a Database the user can read and write to by navigating to:   
     `http://<serverIP>/phpmyadmin`
