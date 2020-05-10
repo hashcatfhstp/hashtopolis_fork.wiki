@@ -12,3 +12,16 @@ Important note: They keyspace shown on the UI is NOT indicative of the ACTUAL ke
 * **Chunk**: A chunk is a part of a keyspace assigned to a specific agent. If a chunk times out, it (or its part) will be reassigned to next free agent.
 Access Management: This manages the access to functions and actions. It is used to apply a fine-grain access management.
 * **Groups**: Used to separate hashlists/tasks/agents from each other if needed. It can be used to have separate independent user groups not interfering with each other.
+
+
+## Setup
+- TODO
+
+## Client 
+- TODO
+
+## Manual
+- TODO
+
+## Supplementary notes
+---TODO--- DSGVO 'n Stuff
