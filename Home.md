@@ -4,7 +4,9 @@ In this manual and in Hashtopolis itself, we use several terms. So let's make th
 
 * **Agent**: A computer running a Hashtopolis client and Hashcat doing the cracking itself.
 * **Hashlist**: A list of hashes saved in the database. Hashlist can be TEXT, HCCAPX or BINARY with most hashlists being the first category.
-* **Task**: A specific attack. Every task has a command line defining how Hashcat will be executed. Files can be assigned to a task (wordlists, rules, ...).
+* **Task**: A specific attack. Every task has a command line defining how Hashcat will be executed. Files can be assigned to a task (wordlists, rules, ...).  
+
+
 * **Supertask**: A grouped number of subtasks. This task itself is not really a task, it just puts all the subtasks together so they can be viewed as one "whole" task.
 * **Subtask**: Is inside a supertask. It has the same properties like a normal task, except that it's priority is only relevant inside the supertask.
 * **Keyspace**: Every task has a predefined key space which says how big set of keys will be searched. 
