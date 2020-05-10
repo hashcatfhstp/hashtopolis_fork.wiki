@@ -18,8 +18,8 @@ In order to leverage the usage of TCP sessions in the python client, the timeout
 
 ## Ubuntu 16.10 Install with Apache2  
 
-Video Tutorial (Thanks to winxp5421)
-Hashtopolis Install video
+[Here](https://www.youtube.com/watch?v=O08gddjVbfc&feature=youtu.be) you can find an installation video - note the git-link in the video is not the FHSTP fork! (Thanks to winxp5421)
+
 
 Installation procedure
 Install required software:   
