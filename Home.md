@@ -21,7 +21,7 @@ In this manual and in Hashtopolis itself, we use several terms. So let's make th
 * [Requirements](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Server-Requirements)  
 * [Installation](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Server-installation)
 ### Client 
-* [Requirements](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Client-requirements)
+* [Requirements](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Client-setup)
 * [Registration](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Client-registration)
 
 ## Manual
