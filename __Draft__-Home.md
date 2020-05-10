@@ -1,4 +1,4 @@
-# FHSTP_Hashtopolis Wiki
+****# FHSTP_Hashtopolis Wiki
 ## Terminology
 In this manual and in Hashtopolis itself, we use several terms. So let's make them clear:
 
