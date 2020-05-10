@@ -34,7 +34,7 @@ Install required software:
 secure the mysql installation (set strong PW, remove Users & test dbs etc.):   
     `mysql_secure_installation`
 
-Create a mySQL User and a Database the user can read and write to by navigating to(grant the hashtopolis user all privileges):   
+**Create** a mySQL **User** and a **Database the user can read and write to** by navigating to:   
     `http://<serverIP>/phpmyadmin`
 
 clone the source code and put it into the www dir:   
