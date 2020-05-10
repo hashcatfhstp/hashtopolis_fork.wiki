@@ -1,4 +1,4 @@
-**Initial Configuration**
+**Initial Configuration**   
 Adjust the configuration variables to your need:
 
 * **Agenttimeout** How long will agent ask for work if there was none last time. Default: 30
@@ -8,18 +8,21 @@ Adjust the configuration variables to your need:
 * **Fieldseparator** Default field separator for data import/export. Default: ":"
 * **HashlistAlias** Identifier used to tell the client the name and location of the hashlist. Default: #HL#
 * **Statustimer** How often should agent report its status during cracking in seconds. Default: 5
-* **Timefmt** Date/time format to display in admin (see PHP function date() for this)
-Users
+* **Timefmt** Date/time format to display in admin (see PHP function date() for this)   
+
+**Users**
 (This section is outdated and needs an update)
 
-User accounts allow you to set user privileges to specific users.
+User accounts allow you to set user privileges to specific users.   
 
 View user (1): This users can only see their own account information and Tasks, this includes Task progress and number of cracks. They cannot see plain text password cracks or any other information.
 Read only user (5): Have the same permissions as lower users (1) plus they can see Hashlists, Superhashlists, Tasks, Chunk Activity and Plain text password cracks.
 Normal User (20): Have the same permissions as lower users (1,5) plus access to Agent Data, Files, Hashcat Releases. User can Create Tasks, Pre-conf Tasks, Supertasks, Hashlists, and Superhashlists. User cannot create Agents, Hashcat Releases, Modify Agents they do not own, or create other users.
 Superuser (30): Has read/write on everything except creating other users or modifying user accounts and server config.
 Admin (50): All hail our dark lord and master!
-Pre-configured Tasks
+
+**Pre-configured Tasks**   
+
 As you might have noticed, you often apply the same kind of attacks against every hashlist you acquire. It would be a waste of time to create tasks every time. That's why Hashtopolis has pre-configured tasks. Pre-configured tasks look like normal tasks but they are not directly attached to any hashlist. Once you upload a new hashlist, you can select which of the pre-configured tasks you want to apply to it. Hashtopolis will then duplicate those tasks for that specific hashlist and execute them in the defined priority.
 
 Features Documentation
