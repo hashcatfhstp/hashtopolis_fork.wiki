@@ -19,7 +19,7 @@ In this manual and in Hashtopolis itself, we use several terms. So let's make th
 ## Setup
 ### Server
 * [Requirements](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Server-Requirements)  
-* [Installation](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Installation)
+* [Installation](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Server-installation)
 ### Client 
 * [Requirements](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Client-requirements)
 * [Registration](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Client-registration)
