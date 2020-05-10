@@ -36,10 +36,3 @@ secure the mysql installation (set strong PW, remove Users & test dbs etc.):
 
 **Create** a **mySQL user** and a **database** to which the **user gets read and write permissions**, under the following URL:   
     `http://<serverIP>/phpmyadmin`
-
-clone the source code and put it into the www dir:   
-
-    git clone https://github.com/s3inlc/hashtopolis.git
-    sudo cp -r hashtopolis /var/www/hashtopolis
-    sudo chown -R www-data:www-data /var/www/hashtopolis
-Make sure that on Apache the "AllowOverride" directive is set to allow usage of .htaccess files. This way all the directories which should be protected from HTTP access will be automatically safe.
