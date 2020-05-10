@@ -136,7 +136,7 @@ Let's assume you have created a hashlist and either assigned a bunch of pre-conf
 * **Cracked** How many hashes were cracked in this task. If clicked, will take you to the actual list of those hashes.  
 * **Agents** Number of agents currently assigned to this task.  
 * **Files** Number of global files attached to this task.  
-* **Priority **Here you can see or change the priority of each task. Tasks with the highest priority are cracked first. If you have an agent assigned to a task and you prioritize a new task over the current one, as soon as the agents will finish their current chunk, they will move to the new task. To make it simple, every time an agent asks for new chunk, it will be directed to the most prioritized task. A lock icon in any column marks secret data.  
+* **Priority** Here you can see or change the priority of each task. Tasks with the highest priority are cracked first. If you have an agent assigned to a task and you prioritize a new task over the current one, as soon as the agents will finish their current chunk, they will move to the new task. To make it simple, every time an agent asks for new chunk, it will be directed to the most prioritized task. A lock icon in any column marks secret data.  
 * **Action** As in every page, an option to delete the task.  
 
 Clicking on task name will take you to task detail, which is one of the most important screens in the system. You can see all the information about the task from the task list plus estimated and spent time, and current cracking speed. You can also see the full command line. Notice that some options are changeable - you can redefine chunk size and after you do that, all agents' benchmarks will be recalculated to match it.  
@@ -168,12 +168,14 @@ Last and also very informative table shows the actual chunks that were dispatche
 * **Dispatch time** When the task was given to the agent.
 A good place to monitor overall cracking activity.
 
-Hashtypes
-Hashcat gets constantly developed and often new hashtypes get added. To be flexible Hashtopolis provides the possibility for the server admin to add new Hashcat algorithms. Even if you use a customized Hashcat with some special algorithm. To add a new type you just need to add the -m number of Hashcat and the name of it.
+**Hashtypes**  
 
-Salted says if a hash of this algorithm has a separate hash value (e.g. vBulletin), but this does not include algorithms which have the salt included in the full hash (e.g. bcrypt). This is a feature to help that when this algorithm is selected on hashlist import, the salted checkbox gets ticked automatically.
+Hashcat gets constantly developed and often new hashtypes get added. To be flexible Hashtopolis provides the possibility for the server admin to add new Hashcat algorithms. Even if you use a customized Hashcat with some special algorithm. To add a new type you just need to add the -m number of Hashcat and the name of it.  
 
-Groups
+Salted says if a hash of this algorithm has a separate hash value (e.g. vBulletin), but this does not include algorithms which have the salt included in the full hash (e.g. bcrypt). This is a feature to help that when this algorithm is selected on hashlist import, the salted checkbox gets ticked automatically.  
+
+**Groups**  
+
 Every user and agent can be assigned to one or more groups which denote to which tasks and hashlists he should have access to. The server admin easily can add existing users and agents to groups on the group page. All created users and registered agents automatically get assigned to the default group on creation.
 
 When a new hashlist is created, the creator can select from the groups he is member of, to which the hashlist should belong. All tasks which are created on this hashlist then are also member of this group. Only agents which are member of the according group will get such tasks assigned and are allowed to work on it.
