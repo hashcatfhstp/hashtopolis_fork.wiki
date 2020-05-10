@@ -1,4 +1,4 @@
-Get the source of Hashtopolis:  
+Get the source of this Hashtopolis-Fork:  
 
 * [Clone the full repository](https://github.com/hashcatfhstp/hashtopolis_fork.git) to the location on the web server where it should run, protect the directories which are outside of `src` and keep the git repository intact.  
 
