@@ -21,7 +21,8 @@ Access Management: This manages the access to functions and actions. It is used 
 * [Requirements](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Server-Requirements)  
 * [Installation](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Installation)
 ### Client 
-- TODO
+* [Requirements](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Client-requirements)
+* [Registration](https://github.com/hashcatfhstp/hashtopolis_fork/wiki/Client-registration)
 
 ## Manual
 - TODO
