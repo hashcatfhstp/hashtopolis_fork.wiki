@@ -1,9 +1,9 @@
-Get the source of this Hashtopolis-Fork:
- 
+[Here](https://www.youtube.com/watch?v=O08gddjVbfc&feature=youtu.be) you can find an installation video - **note** the _git-link in the video is not the FHSTP fork_! (Thanks to winxp5421)
 
-* Clone the full Fork-Repository to the location on the web server where it should run (probably `/var/www`), protect the directories which are outside of `src` and keep the git repository intact.  
 
-**Clone** the **source code** and put it into the `/var/www` dir:   
+**Clone** the **fork-source code** and put it into the `/var/www` dir:   
+
+
 
     cd /var/www
     git clone https://github.com/hashcatfhstp/hashtopolis_fork.git
@@ -17,6 +17,24 @@ Append this to the end of the config:
     <Directory /var/www/hashtopolis/src>  
         AllowOverride All  
     </Directory>
+
+You may want to increase these PHP parameters to accommodate your intended usage.   
+
+    sudo nano /etc/php/7.x/apache2/php.ini  
+    memory_limit = ... eg. 512M  
+    upload_max_filesize = ...  eg. 512M
+    post_max_size = ...  eg. 512M
+
+In order to leverage the usage of TCP sessions in the python client, the timeout of the server needs to be set to something higher than your status update time (5s by default) (in Apache2 the timeout is 5s by default). For Apache2 you need to add/modify following setting:
+
+    KeepAliveTimeout 10  
+
+
+secure the mysql installation (set strong PW, remove Users & test dbs etc.):   
+    `mysql_secure_installation`
+
+**Create** a **mySQL user** and a **database** to which the **user gets read and write permissions**, under the following URL:   
+    `http://<serverIP>/phpmyadmin`
 
 Restart the Apache2 service to apply all changes.  
 
