@@ -34,7 +34,7 @@ Install required software:
 secure the mysql installation (set strong PW, remove Users & test dbs etc.):   
     `mysql_secure_installation`
 
-**Create** a mySQL **User** and a **Database the user can read and write to** by navigating to:   
+**Create** a **MySQL user** and a **database** to which the **user gets read and write permissions**, under the following URL:   
     `http://<serverIP>/phpmyadmin`
 
 clone the source code and put it into the www dir:   
