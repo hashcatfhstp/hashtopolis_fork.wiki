@@ -86,7 +86,7 @@ By simply clicking on the desired time windows, they can be made available (gree
 
 ## Supplementary notes  
 
-Recommendations for GDPR compliant processing of hashlists:
+Recommendations for **GDPR** compliant processing of hashlists:
 
 * If sensitive hashlists are to be processed, users should be assigned their own group without additional members so that other users cannot view the created lists.
 
