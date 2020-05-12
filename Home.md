@@ -54,13 +54,42 @@ Be sure to set correct field separator in Server configuration. The hashlist nam
 
 If you have some tasks pre-configured, you can see them in the list at the bottom. Checking any of them and clicking the 'Create' button will result in duplicating the pre-conf tasks and turning the copies into regular tasks attached to this hashlist. The priority of these new tasks will be sum of the maximum priority of the regular tasks and the priority of their pre-conf originals.
 
-* Create a Task
+* **Tasks**  
 
-* TimeTable
+Create a Task: Task > New Task
 
-* Task-Presettings
+In this form, you can define a new task (it can be pre-configured). Every task needs to have a name, it's REALLY a good idea to keep names organized once you have many of them. The command line entered is not the actual final command line, it will be enriched with more parameters which is the reason you can't use them here (as the form informs you). Also the server config sets a list of blacklisted characters which are not allowed to be used to prevent some command line executions. An example of command line would be: -a 0 #HL# words.txt, provided that you would check words.txt in the table on the right (read below). Finally, Choose an existing hashlist or a pre-configured task.
+
+Following are some tweaking parameters:
+
+The chunk size instructs Hashtopolis, how big chunks should it dispatch to agents, time-wise. This means that more powerful agents will be given larger chunks of key-space compared to less powerful ones, but they should take about the same time. This is achieved by benchmarking the agents prior to giving them chunks.
+
+Next option is the status timer. This defines, how often should an agent report to the server during task cracking. Also you can select which benchmarking type should be used. Generally it's recommended to use the new 'Speed Test' which is also the default selection if set on the config. Only in some cases (big salted lists) it's better to use the 'Runtime Benchmark' type.
+
+The `Small Task` allows to set that only one agent can be assigned to this task at the same time. This is recommended for tasks which are very small and quickly are finished by a single agent and others don't need to waste time in benchmarking it.
+
+You also can set if a task should only be assigned to cpu only agents for specific reasons.
+
+If you have already uploaded something into Global files, you see another table on the right with every file in the system. If you want to use any of those files for this task, check the box next to the item you wish to use. 7-Zip archives when added will show the file extention as ".???" Hashtopolis does not know the name of the file inside of the archive so you must use the file name inside the archive in the task command line. Example: `Wordlist.7z` contains the file `Wordlist.txt` the command line will need to be manualy changed from `Wordlist.???` to `Wordlist.txt`.  
+
+Favorite or complex parameters can be saved as templates in the `Command line` area.
+
+* **TimeTable ** 
+
+TimeTable: Config > Server > Time Management
+
+Administrators can moderate the assignment of tasks and activation of agents via a time management function.
+
+By simply clicking on the desired time windows, they can be made available (green) or prohibited (red). Created tasks are distributed as soon as a green time window is reached and are automatically paused as soon as it is left. The waiting tasks are distributed and processed in the order in which they were created. Ranking is possible by selecting higher priority when creating a task or by the administrator in the task overview - the higher this value is, the earlier the task is assigned (default priority is 1).
 
 
 
-## Supplementary notes
----TODO--- DSGVO 'n Stuff
+## Supplementary notes  
+
+Recommendations for GDPR compliant processing of hashlists:
+
+* If sensitive hashlists are to be processed, users should be assigned their own group without additional members so that other users cannot view the created lists.
+
+* The server-agent infrastructure should definitely support HTTPS by using certificates.
+
+* Hashtopolis servers and agents should be operated with dedicated users. Their homedirectories should be restricted to prevent access from other users.
