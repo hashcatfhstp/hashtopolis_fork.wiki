@@ -74,7 +74,7 @@ If you have already uploaded something into Global files, you see another table 
 
 Favorite or complex parameters can be saved as templates in the `Command line` area.
 
-* **TimeTable ** 
+* **TimeTable** 
 
 TimeTable: Config > Server > Time Management
 
