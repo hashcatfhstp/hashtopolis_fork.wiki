@@ -92,4 +92,4 @@ Recommendations for **GDPR** compliant processing of hashlists:
 
 * The server-agent infrastructure should definitely support HTTPS by using certificates.
 
-* Hashtopolis servers and agents should be operated with dedicated users. Their homedirectories should be restricted to prevent access from other users.
+* Hashtopolis servers and agents should be operated with dedicated users. Their home directories should be restricted to prevent access from other users because hashlists are stored in them.
