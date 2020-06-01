@@ -1,6 +1,6 @@
 ## Python Client  
 
-The Python Client is currently the recomended client to be using with hashtopolis.
+The Python Client is currently the recommended client to be using with hashtopolis.
 ### Standard Client
 Usage and requirements of the original standard python client can be found [here](https://github.com/s3inlc/hashtopolis-agent-python).  
 **NOTE: Regarding GDPR compliance it is important to know that the standard client stores hashlists and potfiles in its home directory!**
