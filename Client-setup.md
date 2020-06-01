@@ -7,6 +7,6 @@ Usage and requirements of the original standard python client can be found [here
 
 
 ### GDPR-Recommended Client  
-Usage and requirements of the original standard python client can be found [here](https://github.com/hashcatfhstp/hashtopolis-agent-python_fork).  
+Usage and requirements of the GDPR-focused python client can be found [here](https://github.com/hashcatfhstp/hashtopolis-agent-python_fork).  
 **NOTE: For better transparency and easier removal of data, in this GDPR-focused version of the client, the hashlists were redirected to the /tmp directory and protected against unauthorized access with unix permissions. Furthermore the creation or retrieval of potfiles by the clients is avoided!**  
 
