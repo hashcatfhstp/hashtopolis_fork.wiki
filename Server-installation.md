@@ -40,4 +40,10 @@ Restart the Apache2 service to apply all changes.
 
 After the above is complete navigate to your Hashtopolis URL with your favorite browser and you should automatically be forwarded to the installation procedure.  
 
+**Self-signed certificate enabling the use of HTTPS for client communication**   
+
+The following [link](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-16-04) describes how to create a self-signed certificate and use it with an apache webserver.
+
+
+
 NOTE: No future updates of this fork should be expected.    
