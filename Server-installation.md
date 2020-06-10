@@ -42,7 +42,7 @@ After the above is complete navigate to your Hashtopolis URL with your favorite 
 
 **Self-signed certificate enabling the use of HTTPS for client communication**   
 
-The following [link](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-16-04) describes how to create a self-signed certificate and use it with an apache webserver.
+The following [link](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-18-04) describes how to create a self-signed certificate and use it with an apache webserver.
 
 
 
