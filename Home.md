@@ -92,6 +92,8 @@ Recommendations for **GDPR** compliant processing of hashlists:
 
 * The server-agent infrastructure should definitely support HTTPS by using certificates.
 
-* Hashtopolis servers and agents should be operated with dedicated users. Their home directories should be restricted to prevent access from other users because hashlists are stored in them.
+* Hashtopolis servers and agents should be operated with dedicated users. Their home directories should be restricted to prevent access from other users because hashlists are stored in them.  
+
+* The owner of the hashlists should be informed on whose infrastructure they are being processed.
 
 If the recommendations are followed, both hashlists and crack results are only accessible to members of the respective group in Hashtopolis, including of course system administrators. During transmission, they are secured with TLS 1.3 and with UNIX permissions on the systems.
